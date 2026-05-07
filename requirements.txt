@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+prophet
+pmdarima
+tensorflow
+fastapi
+uvicorn
+joblib
+openpyxl
+holidays
